@@ -1,0 +1,46 @@
+
+.cart {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  padding: 5px 8px;
+  background: transparent;
+  border: none;
+  color: var(--white);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.cartIconWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.cartIcon {
+  width: 48px;
+  height: 40px;
+}
+
+.cartCount {
+  position: absolute;
+  top: -7px;
+  left: 21px;
+  width: 18px;
+  color: #f08804;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.cartText {
+  font-size: 14px;
+  font-weight: 700;
+  padding-bottom: 3px;
+}
+
+.cart:hover {
+  outline: 1px solid var(--white);
+  outline-offset: 1px;
+}
+

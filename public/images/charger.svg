@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f4efff"/><stop offset="1" stop-color="#ded6f1"/></linearGradient>
+    <linearGradient id="brick" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dce0e7"/></linearGradient>
+    <filter id="shadow" x="-.3" y="-.2" width="1.6" height="1.6"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dy="9"/><feComponentTransfer><feFuncA type="linear" slope=".2"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="480" height="360" rx="18" fill="url(#bg)"/>
+  <circle cx="370" cy="77" r="45" fill="#fff" opacity=".4"/>
+  <g filter="url(#shadow)">
+    <path d="M272 205c71 8 113 32 107 67-5 26-36 29-78 24-37-4-70-18-108-8-28 7-44 23-63 19-28-6-25-37 5-54 42-25 87-54 137-48Z" fill="none" stroke="#777e8d" stroke-width="12" stroke-linecap="round"/>
+    <rect x="128" y="96" width="174" height="160" rx="34" fill="url(#brick)" stroke="#c5cad3" stroke-width="4"/>
+    <rect x="145" y="113" width="140" height="126" rx="25" fill="#fdfdfd"/>
+    <path d="M179 90V65m72 25V65" stroke="#aeb5c0" stroke-width="12" stroke-linecap="round"/>
+    <rect x="185" y="157" width="62" height="42" rx="10" fill="#262b34"/>
+    <path d="M205 167h23l-13 12h16l-25 20 7-15h-15z" fill="#f5c451"/>
+  </g>
+</svg>

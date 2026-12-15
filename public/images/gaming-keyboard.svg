@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eeeaff"/><stop offset="1" stop-color="#d6d1ed"/></linearGradient>
+    <linearGradient id="case" x2="0" y2="1"><stop stop-color="#343243"/><stop offset="1" stop-color="#171720"/></linearGradient>
+    <linearGradient id="rgb"><stop stop-color="#ff5c9b"/><stop offset=".35" stop-color="#a36aff"/><stop offset=".68" stop-color="#4dd8e8"/><stop offset="1" stop-color="#8ce06c"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.7"><feGaussianBlur in="SourceAlpha" stdDeviation="8"/><feOffset dy="10"/><feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="480" height="360" rx="18" fill="url(#bg)"/>
+  <circle cx="85" cy="73" r="40" fill="#fff" opacity=".4"/>
+  <g filter="url(#shadow)" transform="rotate(-4 240 185)">
+    <rect x="59" y="102" width="362" height="162" rx="20" fill="url(#case)"/>
+    <rect x="77" y="119" width="326" height="6" rx="3" fill="url(#rgb)"/>
+    <g fill="#e8e7f2">
+      <rect x="82" y="139" width="36" height="28" rx="5"/><rect x="125" y="139" width="36" height="28" rx="5"/><rect x="168" y="139" width="36" height="28" rx="5"/><rect x="211" y="139" width="36" height="28" rx="5"/><rect x="254" y="139" width="36" height="28" rx="5"/><rect x="297" y="139" width="36" height="28" rx="5"/><rect x="340" y="139" width="46" height="28" rx="5"/>
+      <rect x="82" y="176" width="46" height="28" rx="5"/><rect x="135" y="176" width="36" height="28" rx="5"/><rect x="178" y="176" width="36" height="28" rx="5"/><rect x="221" y="176" width="36" height="28" rx="5"/><rect x="264" y="176" width="36" height="28" rx="5"/><rect x="307" y="176" width="79" height="28" rx="5"/>
+      <rect x="82" y="213" width="58" height="28" rx="5"/><rect x="147" y="213" width="36" height="28" rx="5"/><rect x="190" y="213" width="126" height="28" rx="5"/><rect x="323" y="213" width="63" height="28" rx="5"/>
+    </g>
+    <path d="M92 244h40m13 0h38m13 0h124m14 0h50" stroke="url(#rgb)" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

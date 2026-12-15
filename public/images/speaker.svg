@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f8eee5"/><stop offset="1" stop-color="#f0d7c6"/></linearGradient>
+    <linearGradient id="speaker" x2="1"><stop stop-color="#2c3036"/><stop offset=".5" stop-color="#11151a"/><stop offset="1" stop-color="#343a41"/></linearGradient>
+    <filter id="shadow" x="-.3" y="-.2" width="1.6" height="1.6"><feGaussianBlur in="SourceAlpha" stdDeviation="10"/><feOffset dy="9"/><feComponentTransfer><feFuncA type="linear" slope=".2"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="480" height="360" rx="18" fill="url(#bg)"/>
+  <circle cx="375" cy="80" r="48" fill="#fff" opacity=".35"/>
+  <g filter="url(#shadow)">
+    <rect x="168" y="68" width="144" height="226" rx="68" fill="url(#speaker)"/>
+    <ellipse cx="240" cy="84" rx="58" ry="17" fill="#4a5058"/>
+    <ellipse cx="240" cy="278" rx="58" ry="17" fill="#0d1116"/>
+    <path d="M183 108v143" stroke="#59616b" stroke-width="3" opacity=".6"/>
+    <g fill="#171b20" stroke="#4b525b" stroke-width="3">
+      <circle cx="240" cy="145" r="37"/><circle cx="240" cy="220" r="37"/>
+    </g>
+    <g fill="#68717c"><circle cx="240" cy="145" r="5"/><circle cx="240" cy="220" r="5"/></g>
+    <path d="M216 91h48" stroke="#8bc6b5" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
