@@ -4,15 +4,24 @@ import SearchInput from './SearchInput/SearchInput';
 import SearchButton from './SearchButton/SearchButton';
 import styles from './SearchBar.module.css';
 import { useRef } from 'react';
-function SearchBar() {
-  const searchInputRef = useRef<HTMLInputElement>(null)
+
+interface SearchBarProps {
+  searchQuery: string;
+  onSearchQueryChange: (query: string) => void;
+}
+
+function SearchBar({ searchQuery, onSearchQueryChange }: SearchBarProps) {
+  const searchInputRef = useRef<HTMLInputElement>(null);
+
   return (
     <div className={styles.searchBar}>
       <SearchCategory />
-      <SearchInput inputRef={searchInputRef}/>
-      <SearchButton 
-      onSearch={()=> searchInputRef.current?.focus()}/>
-      {/* Accesses the actual input DOM element through the ref.?.focus() */}
+      <SearchInput
+        inputRef={searchInputRef}
+        value={searchQuery}
+        onChange={onSearchQueryChange}
+      />
+      <SearchButton onSearch={() => searchInputRef.current?.focus()} />
     </div>
   );
 }

@@ -1,11 +1,17 @@
+import { useState } from 'react';
 import Navbar from './components/Navbar/Navbar';
 import HomePage from './pages/HomePage/HomePage';
 
 function App() {
+  const [searchQuery, setSearchQuery] = useState('');
+
   return (
     <>
-      <Navbar />
-      <HomePage />
+      <Navbar
+        searchQuery={searchQuery}
+        onSearchQueryChange={setSearchQuery}
+      />
+      <HomePage searchQuery={searchQuery} />
     </>
   );
 }

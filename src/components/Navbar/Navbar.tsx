@@ -7,13 +7,22 @@ import AccountSection from './AccountSection/AccountSection';
 import SubNavbar from './SubNavbar/SubNavbar';
 import ReturnsOrders from './ReturnsOrders.tsx/ReturnsOrders';
 import Cart from './Cart/Cart';
-function Navbar() {
+
+interface NavbarProps {
+  searchQuery: string;
+  onSearchQueryChange: (query: string) => void;
+}
+
+function Navbar({ searchQuery, onSearchQueryChange }: NavbarProps) {
   return (
     <header>
       <div className={styles.navbar}>
         <Logo />
         <DeliveryLocation />
-        <SearchBar />
+        <SearchBar
+          searchQuery={searchQuery}
+          onSearchQueryChange={onSearchQueryChange}
+        />
         <LanguageSelector />
         <AccountSection />
         <ReturnsOrders/>
