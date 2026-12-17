@@ -1,19 +1,8 @@
-import { useState } from 'react';
-import Navbar from './components/Navbar/Navbar';
-import HomePage from './pages/HomePage/HomePage';
+import { RouterProvider } from 'react-router-dom';
+import {router} from './app/router';
 
 function App() {
-  const [searchQuery, setSearchQuery] = useState('');
-
-  return (
-    <>
-      <Navbar
-        searchQuery={searchQuery}
-        onSearchQueryChange={setSearchQuery}
-      />
-      <HomePage searchQuery={searchQuery} />
-    </>
-  );
+  return <RouterProvider router={router} />;
 }
 
 export default App;

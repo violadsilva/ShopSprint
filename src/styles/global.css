@@ -1,21 +1,20 @@
-*{
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+@import './reset.css';
+@import './variables.css';
+
+/* Global application styles */
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-family-base);
 }
 
-body{
-  font-family : Arial, sans-serif;
-  background-color: #eaeded;
-  color: #0f1111;
-}
-:root {
-  --primary-color: #131921;
-  --secondary-color: #232f3e;
-  --accent-color: #febd69;
-  --background-color: #eaeded;
-  --text-color: #0f1111;
-  --white: #ffffff;
-  --card-width: calc((100% - 48px) / 4);
+/* Root application container */
+#root {
+  min-height: 100vh;
 }
 
+/* Improve keyboard navigation accessibility */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}

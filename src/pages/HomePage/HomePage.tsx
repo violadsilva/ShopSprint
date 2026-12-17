@@ -1,4 +1,3 @@
-
 import { useState } from 'react';
 
 import ProductGrid from '@/features/products/components/ProductGrid/ProductGrid';
@@ -30,7 +29,7 @@ function HomePage({ searchQuery }: HomePageProps) {
         <option value ="furniture">Furniture</option>
         <option value = "beauty">Beauty</option>
         <option value = "homes"></option>
-        
+
       </select>
 
       <ProductGrid products={products} />
