@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#fff5e8"/>
+      <stop offset="1" stop-color="#f2d9be"/>
+    </linearGradient>
+    <linearGradient id="pot" x2="0" y2="1">
+      <stop stop-color="#6f8590"/>
+      <stop offset="1" stop-color="#3d5662"/>
+    </linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.6">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8"/>
+      <feOffset dy="9"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".18"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="480" height="360" rx="18" fill="url(#background)"/>
+  <circle cx="382" cy="72" r="44" fill="#fff" opacity=".45"/>
+  <ellipse cx="240" cy="293" rx="145" ry="15" fill="#8d6a50" opacity=".14"/>
+  <g filter="url(#shadow)">
+    <rect x="131" y="114" width="218" height="24" rx="12" fill="#344b56"/>
+    <path d="M151 137h178l-14 123a25 25 0 0 1-25 22h-100a25 25 0 0 1-25-22z" fill="url(#pot)"/>
+    <path d="M329 158h44a23 23 0 0 1 0 46h-49" fill="none" stroke="#344b56" stroke-width="15" stroke-linecap="round"/>
+    <path d="M220 100c-12-17 13-21 1-39m34 39c-12-17 13-21 1-39" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".78"/>
+    <rect x="207" y="112" width="66" height="9" rx="4.5" fill="#253b46"/>
+  </g>
+  <path d="M105 286h270" stroke="#c5a487" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+</svg>

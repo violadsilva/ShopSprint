@@ -1,0 +1,54 @@
+
+.carousel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.track {
+  display: flex;
+  flex-direction: row;
+  flex: 1;
+  gap: 16px;
+  min-width: 0;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+
+.track > * {
+  flex: 0 0 auto;
+  width: max-content;
+}
+
+.track > * > * {
+  flex: 0 0 auto;
+  width: max-content;
+}
+
+.arrow {
+  flex-shrink: 0;
+  width: 40px;
+  height: 60px;
+  border: 1px solid #d5d9d9;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #131921;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.arrow:hover {
+  background-color: #eaeded;
+}
+
+.arrow:focus-visible {
+  outline: 2px solid #007185;
+  outline-offset: 2px;
+}

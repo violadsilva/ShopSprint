@@ -1,0 +1,72 @@
+
+.hero {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  margin: 0 auto;
+  background: #dce2e5;
+}
+
+.bannerImage {
+  width: 100%;
+  height: clamp(220px, 34vw, 430px);
+  object-fit: cover;
+  display: block;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  min-width: 46px;
+  min-height: 84px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #131921;
+  border: 1px solid #d5d9d9;
+  padding: 12px 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.arrow:hover {
+  background: #ffffff;
+}
+
+.arrow:first-of-type {
+  left: 12px;
+}
+
+.arrow:last-of-type {
+  right: 12px;
+}
+
+.arrow:focus-visible {
+  outline: 3px solid #febd69;
+  outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  .arrow {
+    min-width: 38px;
+    min-height: 62px;
+    padding: 8px 6px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bannerImage {
+    height: 180px;
+  }
+
+  .arrow:first-of-type {
+    left: 6px;
+  }
+
+  .arrow:last-of-type {
+    right: 6px;
+  }
+}

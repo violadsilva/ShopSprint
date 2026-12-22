@@ -1,0 +1,306 @@
+.locationSelector {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 7px 8px;
+
+  background: transparent;
+  color: #ffffff;
+
+  border: 1px solid transparent;
+  border-radius: 2px;
+
+  cursor: pointer;
+  text-align: left;
+  white-space: nowrap;
+
+  transition: border-color 0.2s ease;
+}
+
+.locationSelector:hover {
+  border-color: #ffffff;
+}
+
+.locationSelector:focus-visible {
+  outline: 2px solid #febd69;
+  outline-offset: 2px;
+}
+
+.locationSelector svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  align-self: flex-end;
+}
+
+
+
+.locationText {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0;
+  white-space: nowrap;
+}
+
+
+.deliveryLabel {
+  color: #cccccc;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+
+
+.locationName {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 18px;
+}
+
+
+.overlay {
+  position: fixed;
+  inset: 0;
+
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 16px;
+
+  background-color: rgba(0, 0, 0, 0.55);
+  box-sizing: border-box;
+}
+
+.popup {
+  position: relative;
+
+  width: 100%;
+  max-width: 400px;
+
+  padding: 28px 24px;
+
+  background-color: #ffffff;
+  color: #0f1111;
+
+  border-radius: 8px;
+
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+
+  box-sizing: border-box;
+
+  animation: popupAppear 0.2s ease-out;
+}
+
+@keyframes popupAppear {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.popup h2 {
+  margin: 0 30px 12px 0;
+
+  color: #0f1111;
+
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+
+.popup p {
+  margin: 0 0 18px;
+
+  color: #565959;
+
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+.popup input {
+  display: block;
+
+  width: 100%;
+
+  padding: 11px 12px;
+
+  background-color: #ffffff;
+  color: #0f1111;
+
+  border: 1px solid #888c8c;
+  border-radius: 4px;
+
+  outline: none;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  box-sizing: border-box;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.popup input::placeholder {
+  color: #888c8c;
+}
+
+.popup input:focus {
+  border-color: #007185;
+  box-shadow: 0 0 3px 2px rgba(0, 113, 133, 0.25);
+}
+
+.popup [role='alert'] {
+  margin: 8px 0 0;
+
+  color: #b12704;
+
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+
+.closeButton {
+  position: absolute;
+
+  top: 10px;
+  right: 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 32px;
+
+  padding: 0;
+
+  background: transparent;
+  color: #565959;
+
+  border: none;
+  border-radius: 4px;
+
+  font-size: 26px;
+  line-height: 1;
+
+  cursor: pointer;
+}
+
+.closeButton:hover {
+  background-color: #eeeeee;
+  color: #0f1111;
+}
+
+.closeButton:focus-visible {
+  outline: 2px solid #007185;
+}
+
+
+.popup > button:last-child {
+  display: block;
+
+  width: 100%;
+
+  margin-top: 18px;
+  padding: 11px;
+
+  background-color: #ffd814;
+  color: #0f1111;
+
+  border: 1px solid #fcd200;
+  border-radius: 20px;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: background-color 0.2s ease;
+}
+
+.popup > button:last-child:hover {
+  background-color: #f7ca00;
+}
+
+.popup > button:last-child:focus-visible {
+  outline: 2px solid #007185;
+  outline-offset: 2px;
+}
+
+
+@media (max-width: 768px) {
+  .locationSelector {
+    padding: 6px;
+    gap: 4px;
+  }
+
+  .locationName {
+    font-size: 13px;
+  }
+
+  .deliveryLabel {
+    font-size: 11px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .locationSelector {
+    gap: 3px;
+    padding: 5px;
+  }
+
+  .locationSelector svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .locationName {
+    font-size: 12px;
+  }
+
+  .deliveryLabel {
+    font-size: 10px;
+  }
+
+  .popup {
+    max-width: 100%;
+    padding: 24px 18px;
+  }
+
+  .popup h2 {
+    font-size: 18px;
+  }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .popup {
+    animation: none;
+  }
+
+  .locationSelector,
+  .popup input,
+  .popup > button:last-child {
+    transition: none;
+  }
+}

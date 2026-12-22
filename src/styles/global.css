@@ -1,20 +1,29 @@
-@import './reset.css';
-@import './variables.css';
+:root {
+ --color-primary: #131921;
+ --color-secondary: #232f3e;
+ --color-accent: #febd69;
+ --color-accent: #febd69;
+ --color-background: #eaeded;
+ --color-surface: #ffffff;
+ --color-text:  #0f1111;
+ --color-text-muted: #565959;
+ --spacng-xs: 4px;
+ --spacing-sm: 8px;
+ --spacing-md: 16px;
+ --spacing-lg: 24px;
+ --spacing-xl: 32px;
 
-/* Global application styles */
-body {
-  background-color: var(--color-background);
-  color: var(--color-text-primary);
-  font-family: var(--font-family-base);
+ --container-width: 1500px;
 }
 
-/* Root application container */
+html,
+body,
 #root {
-  min-height: 100vh;
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
 }
 
-/* Improve keyboard navigation accessibility */
-:focus-visible {
-  outline: 2px solid var(--color-accent);
-  outline-offset: 2px;
+body {
+  font-family: Arial, Helvetica, sans-serif;
 }

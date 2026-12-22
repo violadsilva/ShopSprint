@@ -1,5 +1,26 @@
 # React + TypeScript + Vite
 
+## Products API
+
+The storefront uses these REST endpoints:
+
+- `GET /api/products?category=<id>&q=<query>` returns an array of products.
+- `GET /api/categories` returns `{ "id": string, "name": string }` objects.
+- `GET /api/cart` returns `{ "product": Product, "quantity": number }` objects.
+- `PUT /api/cart/items` replaces the cart and accepts
+  `{ "items": [{ "productId": number, "quantity": number }] }`. It returns the
+  resulting cart in the `GET /api/cart` shape.
+
+Products must match the `Product` type in
+`src/features/products/types/product.types.ts`. During development, MSW serves
+these endpoints using the sample catalog, including search/category filtering
+and cart updates. The local cart is also cached in `localStorage`.
+
+For a separately hosted API, copy `.env.example` to `.env.local` and set
+`VITE_API_BASE_URL` to the backend origin (for example,
+`https://api.example.com`). The resulting URL will be
+`<VITE_API_BASE_URL>/api/products`.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:

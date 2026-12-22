@@ -1,0 +1,34 @@
+.homePage {
+  width: 100%;
+  min-height: calc(100vh - 104px);
+  padding-bottom: 32px;
+  overflow: hidden;
+  background:
+    linear-gradient(180deg, #dce8ef 0, #edf2f4 360px, #eaeded 620px);
+}
+
+.status {
+  position: relative;
+  z-index: 1;
+  max-width: 1440px;
+  margin: 20px auto;
+  padding: 22px 24px;
+  background: #ffffff;
+  color: #0f1111;
+  font-size: 15px;
+}
+
+@media (max-width: 1488px) {
+  .status {
+    margin-right: 24px;
+    margin-left: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .status {
+    margin-right: 12px;
+    margin-left: 12px;
+    padding: 18px;
+  }
+}

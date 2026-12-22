@@ -1,8 +1,15 @@
-import { RouterProvider } from 'react-router-dom';
-import {router} from './app/router';
+import { AuthProvider } from '@/features/auth/context/AuthContext';
+import { CartProvider } from '@/features/cart/context/CartContext';
+import AppRouter from './app/AppRouter';
 
 function App() {
-  return <RouterProvider router={router} />;
+  return (
+    <CartProvider>
+      <AuthProvider>
+        <AppRouter />
+      </AuthProvider>
+    </CartProvider>
+  );
 }
 
 export default App;

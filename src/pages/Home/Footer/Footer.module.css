@@ -1,0 +1,143 @@
+.footer {
+  width: 100%;
+  background-color: #232f3e;
+  color: #ffffff;
+}
+
+.backToTop {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 14px 16px;
+  border: 0;
+  background-color: #37475a;
+  color: #ffffff;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 0.18s ease;
+}
+
+.backToTop:hover {
+  background-color: #485769;
+}
+
+.backToTop:focus-visible,
+.footer a:focus-visible {
+  outline: 2px solid #febd69;
+  outline-offset: 3px;
+}
+
+.footerContent {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 48px;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 46px 32px 52px;
+}
+
+.footerColumn h3 {
+  margin: 0 0 14px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.footerColumn ul {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footerColumn a {
+  color: #dddddd;
+  font-size: 14px;
+  line-height: 1.45;
+  text-decoration: none;
+}
+
+.footerColumn a:hover {
+  text-decoration: underline;
+}
+
+.footerBottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  min-height: 140px;
+  padding: 26px 16px 24px;
+  border-top: 1px solid #3a4553;
+  background-color: #131a22;
+  text-align: center;
+}
+
+.footerBottom h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.footerBottom p {
+  margin: 0;
+  color: #dddddd;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.legalLinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.legalLinks a {
+  color: #dddddd;
+  text-decoration: none;
+}
+
+.legalLinks a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .footerContent {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 24px;
+    padding: 36px 24px 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footerContent {
+    gap: 28px 16px;
+    padding: 30px 18px 34px;
+  }
+
+  .footerColumn h3 {
+    font-size: 14px;
+  }
+
+  .footerColumn a {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 340px) {
+  .footerContent {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .backToTop {
+    transition: none;
+  }
+}
