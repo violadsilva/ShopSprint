@@ -1,0 +1,75 @@
+.subNavbar {
+  grid-area: departments;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-width: 0;
+  min-height: 40px;
+  padding: 0 16px;
+  overflow-x: auto;
+  background: #232f3e;
+  color: #ffffff;
+  scrollbar-width: none;
+  white-space: nowrap;
+}
+
+.subNavbar::-webkit-scrollbar {
+  display: none;
+}
+
+.allButton,
+.categoryLinks a {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  min-height: 40px;
+  padding: 0;
+  border: 1px solid transparent;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.allButton {
+  gap: 5px;
+}
+
+.categoryLinks {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.allButton:hover,
+.categoryLinks a:hover {
+  outline: 1px solid #ffffff;
+  outline-offset: 4px;
+}
+
+.allButton:focus-visible,
+.categoryLinks a:focus-visible {
+  outline: 2px solid #febd69;
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  .subNavbar {
+    gap: 18px;
+    padding: 0 10px;
+  }
+
+  .categoryLinks {
+    gap: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .subNavbar,
+  .categoryLinks {
+    gap: 14px;
+  }
+}

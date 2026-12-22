@@ -1,20 +1,18 @@
-
-import Logo from './Logo/Logo';
-import LocationSelector from './LocationSelector/LocationSelector';
+import Logo from '../Logo/Logo';
+import LocationSelector from '../LocationSelector/LocationSelector';
 import styles from './Navbar.module.css';
-import LanguageSelector from './LanguageSelector/LanguageSelector';
-import SearchBar from './SearchBar/SearchBar';
-import { Link } from 'react-router-dom';
+import LanguageSelector from '../LanguageSelector/LanguageSelector';
+import SearchBar from '../SearchBar/SearchBar';
+import SubNavbar from './SubNavbar';
 
 import { useState, useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
 
 import useDebounce from '@/features/navigation/hooks/useDebounce';
 
-import { useCart } from '../../../cart/context/CartContext';
+import { useCart } from '../../../../cart/context/CartContext';
 function Navbar() {
-  
-const { cartCount } = useCart();
+  const { cartCount } = useCart();
 
   const [searchParams, setSearchParams] = useSearchParams();
 
@@ -86,28 +84,15 @@ const { cartCount } = useCart();
         className={styles.cartSummary}
         aria-label={`Cart, ${cartCount} items`}
       >
-        <svg
-          aria-hidden="true"
-          viewBox="0 0 32 28"
-          focusable="false"
-        >
+        <svg aria-hidden="true" viewBox="0 0 32 28" focusable="false">
           <path d="M2 3h4l3.2 15.2a2 2 0 0 0 2 1.6h13.5a2 2 0 0 0 1.9-1.4L30 8H8" />
           <circle cx="12" cy="24" r="1.8" />
           <circle cx="24" cy="24" r="1.8" />
         </svg>
-         <span className={styles.cartCount}>{cartCount}</span>
+        <span className={styles.cartCount}>{cartCount}</span>
         <strong>Cart</strong>
       </div>
-      <nav className={styles.departmentNav} aria-label="Shop departments">
-        <Link to="/">☰ <strong>All</strong></Link>
-        <Link to="/?category=electronics">Electronics</Link>
-        <Link to="/?category=fashion">Fashion</Link>
-        <Link to="/?category=books">Books</Link>
-        <Link to="/?category=home">Home &amp; Kitchen</Link>
-        <Link to="/">Today's Deals</Link>
-        <Link to="/">Best Sellers</Link>
-        <Link to="/">New Arrivals</Link>
-      </nav>
+      <SubNavbar />
     </header>
   );
 }

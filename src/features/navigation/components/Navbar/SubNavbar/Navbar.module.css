@@ -114,45 +114,6 @@
   font-weight: 700;
 }
 
-.departmentNav {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  min-height: 40px;
-  padding: 0 16px;
-  overflow-x: auto;
-  background-color: #232f3e;
-  scrollbar-width: none;
-  white-space: nowrap;
-}
-
-.departmentNav::-webkit-scrollbar {
-  display: none;
-}
-
-.departmentNav a {
-  display: inline-flex;
-  align-items: center;
-  flex: 0 0 auto;
-  min-height: 40px;
-  color: #ffffff;
-  font-size: 13px;
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.departmentNav a:hover {
-  outline: 1px solid #ffffff;
-  outline-offset: 4px;
-}
-
-.departmentNav a:focus-visible,
-.departmentNav a:first-child:focus-visible {
-  outline: 2px solid #febd69;
-  outline-offset: 2px;
-}
-
 @media (max-width: 900px) {
   .navbar {
     grid-template-columns: max-content minmax(78px, 0.7fr) minmax(120px, 1.5fr) max-content;
@@ -194,25 +155,17 @@
     display: none;
   }
 
-  .departmentNav {
-    justify-content: flex-start;
-    gap: 18px;
-    padding: 0 10px;
-  }
 }
 
 @media (max-width: 480px) {
   .navbar {
-    grid-template-columns: max-content minmax(62px, 0.7fr) minmax(96px, 1.4fr) max-content;
+    grid-template-columns:
+      max-content minmax(62px, 0.7fr) minmax(96px, 1.4fr) max-content;
     column-gap: 5px;
   }
 
   .navbar > :nth-child(2) svg {
     width: 16px;
     height: 16px;
-  }
-
-  .departmentNav {
-    gap: 14px;
   }
 }
