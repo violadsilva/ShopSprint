@@ -6,30 +6,30 @@
   align-items: center;
   padding: 40px 16px;
   box-sizing: border-box;
-  background: linear-gradient(180deg, #f7f8f8, #eaeded);
+  background: linear-gradient(180deg, var(--color-background-subtle), var(--color-background));
 }
 
 .card {
   width: 100%;
   max-width: 380px;
   padding: 26px 28px;
-  background-color: #ffffff;
-  border: 1px solid #d5d9d9;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: 4px;
-  box-shadow: 0 2px 8px rgb(15 17 17 / 8%);
+  box-shadow: 0 2px 8px var(--color-shadow-soft);
   box-sizing: border-box;
 }
 
 .card > h1 {
   margin: 0 0 8px;
-  color: #0f1111;
+  color: var(--color-text);
   font-size: 25px;
   font-weight: 500;
 }
 
 .card > p {
   margin: 0 0 20px;
-  color: #565959;
+  color: var(--color-text-muted);
 }
 
 .card form {
@@ -39,7 +39,7 @@
 
 .card form label {
   margin-top: 4px;
-  color: #0f1111;
+  color: var(--color-text);
   font-size: 14px;
   font-weight: 700;
 }
@@ -48,27 +48,27 @@
   width: 100%;
   min-height: 40px;
   padding: 8px 10px;
-  border: 1px solid #888c8c;
+  border: 1px solid var(--color-input-border);
   border-radius: 4px;
-  background: #ffffff;
-  color: #0f1111;
+  background: var(--color-surface);
+  color: var(--color-text);
   font: inherit;
   box-sizing: border-box;
 }
 
 .card form input:focus {
-  border-color: #e77600;
+  border-color: var(--color-accent-strong);
   outline: 0;
-  box-shadow: 0 0 3px 2px rgb(231 118 0 / 25%);
+  box-shadow: 0 0 3px 2px var(--color-link-shadow);
 }
 
 .card form input[aria-invalid='true'] {
-  border-color: #b12704;
+  border-color: var(--color-error);
 }
 
 .card form [role='alert'] {
   margin: 0;
-  color: #b12704;
+  color: var(--color-error);
   font-size: 13px;
 }
 
@@ -76,17 +76,17 @@
   min-height: 40px;
   margin-top: 10px;
   padding: 9px 14px;
-  border: 1px solid #fcd200;
+  border: 1px solid var(--color-accent-border);
   border-radius: 20px;
-  background-color: #ffd814;
-  color: #0f1111;
+  background-color: var(--color-button-accent);
+  color: var(--color-text);
   font: inherit;
   font-size: 14px;
   cursor: pointer;
 }
 
 .card form button:hover:not(:disabled) {
-  background-color: #f7ca00;
+  background-color: var(--color-button-accent-hover);
 }
 
 .card form button:disabled {
@@ -96,7 +96,7 @@
 
 .card form button:focus-visible,
 .footer a:focus-visible {
-  outline: 2px solid #007185;
+  outline: 2px solid var(--color-link);
   outline-offset: 2px;
 }
 
@@ -106,7 +106,7 @@
 }
 
 .footer a {
-  color: #007185;
+  color: var(--color-link);
   text-decoration: none;
 }
 

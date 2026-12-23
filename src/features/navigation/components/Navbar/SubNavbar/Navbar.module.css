@@ -2,18 +2,17 @@
   display: grid;
   grid-template-columns:
     max-content max-content minmax(180px, 1fr) max-content
-    max-content max-content max-content;
+    max-content max-content max-content max-content;
   grid-template-areas:
-    'logo location search language account orders cart'
-    'departments departments departments departments departments departments departments';
+    'logo location search language theme account orders cart'
+    'departments departments departments departments departments departments departments departments';
   align-items: center;
-  column-gap: 12px;
+  column-gap: var(--spacing-sm);
   width: 100%;
-  box-sizing: border-box;
   position: relative;
   z-index: 100;
-  background-color: #131921;
-  color: #ffffff;
+  background-color: var(--color-primary);
+  color: var(--color-text-inverse);
 }
 
 .navbar > :nth-child(1) {
@@ -35,18 +34,22 @@
 }
 
 .navbar > :nth-child(5) {
-  grid-area: account;
+  grid-area: theme;
 }
 
 .navbar > :nth-child(6) {
-  grid-area: orders;
+  grid-area: account;
 }
 
 .navbar > :nth-child(7) {
-  grid-area: cart;
+  grid-area: orders;
 }
 
 .navbar > :nth-child(8) {
+  grid-area: cart;
+}
+
+.navbar > :nth-child(9) {
   grid-area: departments;
 }
 
@@ -69,7 +72,7 @@
 
 .headerAction:hover,
 .cartSummary:hover {
-  border-color: #ffffff;
+  border-color: var(--color-text-inverse);
 }
 
 .headerAction span {
@@ -109,19 +112,20 @@
   position: absolute;
   top: 2px;
   left: 28px;
-  color: #f3a847;
+  color: var(--color-accent-strong);
   font-size: 16px;
   font-weight: 700;
 }
 
 @media (max-width: 900px) {
   .navbar {
-    grid-template-columns: max-content minmax(78px, 0.7fr) minmax(120px, 1.5fr) max-content;
+    grid-template-columns:
+      max-content minmax(62px, 0.7fr) minmax(96px, 1.4fr) max-content max-content;
     grid-template-areas:
-      'logo location search language'
-      'departments departments departments departments';
+      'logo location search language cart'
+      'departments departments departments departments departments';
     grid-template-rows: 58px 40px;
-    column-gap: 8px;
+    column-gap: var(--spacing-sm);
   }
 
   .navbar > :nth-child(2) {
@@ -154,18 +158,35 @@
   .navbar > :nth-child(7) {
     display: none;
   }
-
 }
 
 @media (max-width: 480px) {
   .navbar {
-    grid-template-columns:
-      max-content minmax(62px, 0.7fr) minmax(96px, 1.4fr) max-content;
-    column-gap: 5px;
+    column-gap: var(--spacing-xs);
   }
 
   .navbar > :nth-child(2) svg {
     width: 16px;
     height: 16px;
   }
+}
+.themeSelector {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--spacing-xs);
+  color: var(--color-text-inverse);
+  font-size: 12px;
+  min-width: 75px;
+}
+
+.themeSelector select {
+  width: 100%;
+  padding: 5px;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  cursor: pointer;
+  font-size: 12px;
 }

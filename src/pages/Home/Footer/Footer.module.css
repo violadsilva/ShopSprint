@@ -1,7 +1,7 @@
 .footer {
   width: 100%;
-  background-color: #232f3e;
-  color: #ffffff;
+  background-color: var(--color-secondary);
+  color: var(--color-text-inverse);
 }
 
 .backToTop {
@@ -10,8 +10,8 @@
   min-height: 48px;
   padding: 14px 16px;
   border: 0;
-  background-color: #37475a;
-  color: #ffffff;
+  background-color: var(--color-footer-accent);
+  color: var(--color-text-inverse);
   font: inherit;
   font-size: 13px;
   cursor: pointer;
@@ -19,12 +19,12 @@
 }
 
 .backToTop:hover {
-  background-color: #485769;
+  background-color: var(--color-footer-accent-hover);
 }
 
 .backToTop:focus-visible,
 .footer a:focus-visible {
-  outline: 2px solid #febd69;
+  outline: 2px solid var(--color-accent);
   outline-offset: 3px;
 }
 
@@ -39,7 +39,7 @@
 
 .footerColumn h3 {
   margin: 0 0 14px;
-  color: #ffffff;
+  color: var(--color-text-inverse);
   font-size: 16px;
   font-weight: 700;
   line-height: 1.35;
@@ -54,7 +54,7 @@
 }
 
 .footerColumn a {
-  color: #dddddd;
+  color: var(--color-text-soft);
   font-size: 14px;
   line-height: 1.45;
   text-decoration: none;
@@ -71,14 +71,14 @@
   gap: 10px;
   min-height: 140px;
   padding: 26px 16px 24px;
-  border-top: 1px solid #3a4553;
-  background-color: #131a22;
+  border-top: 1px solid var(--color-border-dark);
+  background-color: var(--color-footer-background);
   text-align: center;
 }
 
 .footerBottom h2 {
   margin: 0;
-  color: #ffffff;
+  color: var(--color-text-inverse);
   font-size: 23px;
   font-weight: 700;
   letter-spacing: 0.2px;
@@ -86,7 +86,7 @@
 
 .footerBottom p {
   margin: 0;
-  color: #dddddd;
+  color: var(--color-text-soft);
   font-size: 12px;
   line-height: 1.5;
 }
@@ -99,7 +99,7 @@
 }
 
 .legalLinks a {
-  color: #dddddd;
+  color: var(--color-text-soft);
   text-decoration: none;
 }
 

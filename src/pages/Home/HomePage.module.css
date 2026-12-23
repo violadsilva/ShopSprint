@@ -1,20 +1,25 @@
 .homePage {
   width: 100%;
   min-height: calc(100vh - 104px);
-  padding-bottom: 32px;
+  padding-bottom: var(--spacing-xl);
   overflow: hidden;
   background:
-    linear-gradient(180deg, #dce8ef 0, #edf2f4 360px, #eaeded 620px);
+    linear-gradient(
+      180deg,
+      var(--color-hero-background) 0,
+      var(--color-background-subtle) 360px,
+      var(--color-background) 620px
+    );
 }
 
 .status {
   position: relative;
   z-index: 1;
-  max-width: 1440px;
+  max-width: var(--content-width);
   margin: 20px auto;
   padding: 22px 24px;
-  background: #ffffff;
-  color: #0f1111;
+  background: var(--color-surface);
+  color: var(--color-text);
   font-size: 15px;
 }
 

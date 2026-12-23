@@ -10,13 +10,13 @@
   padding: 8px 10px;
   background: transparent;
   border: 1px solid transparent;
-  color: white;
+  color: var(--color-text-inverse);
   cursor: pointer;
   font-weight: 600;
 }
 
 .languageButton:hover {
-  border-color: white;
+  border-color: var(--color-text-inverse);
 }
 
 .chevron {
@@ -25,7 +25,7 @@
   margin-top: 6px;
   border-left: 4px solid transparent;
   border-right: 4px solid transparent;
-  border-top: 5px solid #aab0b6;
+  border-top: 5px solid var(--color-text-muted);
 }
 
 .dropdown {
@@ -35,11 +35,11 @@
   width: 282px;
   box-sizing: border-box;
   padding: 16px 20px 16px;
-  background: #fff;
-  border: 1px solid #bbb;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
   border-radius: 3px;
-  box-shadow: 0 3px 10px rgb(0 0 0 / 20%);
-  color: #111;
+  box-shadow: 0 3px 10px var(--color-shadow);
+  color: var(--color-text);
   z-index: 200;
 }
 
@@ -50,9 +50,9 @@
   right: 24px;
   width: 12px;
   height: 12px;
-  background: #fff;
-  border-top: 1px solid #bbb;
-  border-left: 1px solid #bbb;
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border-strong);
+  border-left: 1px solid var(--color-border-strong);
   transform: rotate(45deg);
 }
 
@@ -86,19 +86,19 @@
   height: 16px;
   flex: 0 0 16px;
   margin: 2px 0 0;
-  border: 1.5px solid #767676;
+  border: 1.5px solid var(--color-input-border);
   border-radius: 50%;
-  background: #fff;
+  background: var(--color-surface);
   box-sizing: border-box;
   cursor: pointer;
 }
 
 .dropdown label input:checked {
-  border: 5px solid #e77600;
+  border: 5px solid var(--color-accent-strong);
 }
 
 .dropdown label input:focus-visible {
-  outline: 2px solid #007185;
+  outline: 2px solid var(--color-link);
   outline-offset: 2px;
 }
 
@@ -108,7 +108,7 @@
 
 .dropdown label span:last-child {
   margin-left: 2px;
-  color: #333;
+  color: var(--color-text);
 }
 
 .dropdown .actions {
@@ -117,7 +117,7 @@
   gap: 8px;
   margin-top: 10px;
   padding-top: 10px;
-  border-top: 1px solid #ddd;
+  border-top: 1px solid var(--color-border);
 }
 
 .dropdown .actions button {
@@ -130,15 +130,15 @@
 }
 
 .dropdown .actions button:first-child {
-  border: 1px solid #d5d9d9;
-  background: #fff;
-  color: #0f1111;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text);
 }
 
 .dropdown .actions button:last-child {
-  border: 1px solid #fcd200;
-  background: #ffd814;
-  color: #0f1111;
+  border: 1px solid var(--color-accent-border);
+  background: var(--color-button-accent);
+  color: var(--color-text);
 }
 
 .dropdown .actions button:disabled {
@@ -151,10 +151,10 @@
   display: block;
   margin: 8px -20px -16px;
   padding: 12px 20px 14px;
-  border-top: 1px solid #ddd;
+  border-top: 1px solid var(--color-border);
   font-size: 13px;
   line-height: 18px;
   text-align: left;
   white-space: pre;
-  color: #007185;
+  color: var(--color-link);
 }

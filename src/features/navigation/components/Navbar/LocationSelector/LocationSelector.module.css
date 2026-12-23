@@ -6,7 +6,7 @@
   padding: 7px 8px;
 
   background: transparent;
-  color: #ffffff;
+  color: var(--color-text-inverse);
 
   border: 1px solid transparent;
   border-radius: 2px;
@@ -19,11 +19,11 @@
 }
 
 .locationSelector:hover {
-  border-color: #ffffff;
+  border-color: var(--color-text-inverse);
 }
 
 .locationSelector:focus-visible {
-  outline: 2px solid #febd69;
+  outline: 2px solid var(--color-accent);
   outline-offset: 2px;
 }
 
@@ -47,7 +47,7 @@
 
 
 .deliveryLabel {
-  color: #cccccc;
+  color: var(--color-text-subtle);
   font-size: 14px;
   font-weight: 400;
   line-height: 16px;
@@ -56,7 +56,7 @@
 
 
 .locationName {
-  color: #ffffff;
+  color: var(--color-text-inverse);
   font-size: 16px;
   font-weight: 700;
   line-height: 18px;
@@ -75,7 +75,7 @@
 
   padding: 16px;
 
-  background-color: rgba(0, 0, 0, 0.55);
+  background-color: var(--color-overlay-modal);
   box-sizing: border-box;
 }
 
@@ -87,12 +87,12 @@
 
   padding: 28px 24px;
 
-  background-color: #ffffff;
-  color: #0f1111;
+  background-color: var(--color-surface);
+  color: var(--color-text);
 
   border-radius: 8px;
 
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 4px 20px var(--color-shadow-strong);
 
   box-sizing: border-box;
 
@@ -115,7 +115,7 @@
 .popup h2 {
   margin: 0 30px 12px 0;
 
-  color: #0f1111;
+  color: var(--color-text);
 
   font-size: 20px;
   font-weight: 700;
@@ -126,7 +126,7 @@
 .popup p {
   margin: 0 0 18px;
 
-  color: #565959;
+  color: var(--color-text-muted);
 
   font-size: 14px;
   line-height: 1.5;
@@ -140,10 +140,10 @@
 
   padding: 11px 12px;
 
-  background-color: #ffffff;
-  color: #0f1111;
+  background-color: var(--color-surface);
+  color: var(--color-text);
 
-  border: 1px solid #888c8c;
+  border: 1px solid var(--color-input-border);
   border-radius: 4px;
 
   outline: none;
@@ -159,18 +159,18 @@
 }
 
 .popup input::placeholder {
-  color: #888c8c;
+  color: var(--color-input-border);
 }
 
 .popup input:focus {
-  border-color: #007185;
-  box-shadow: 0 0 3px 2px rgba(0, 113, 133, 0.25);
+  border-color: var(--color-link);
+  box-shadow: 0 0 3px 2px var(--color-link-shadow);
 }
 
 .popup [role='alert'] {
   margin: 8px 0 0;
 
-  color: #b12704;
+  color: var(--color-error);
 
   font-size: 13px;
   line-height: 1.4;
@@ -193,7 +193,7 @@
   padding: 0;
 
   background: transparent;
-  color: #565959;
+  color: var(--color-text-muted);
 
   border: none;
   border-radius: 4px;
@@ -205,12 +205,12 @@
 }
 
 .closeButton:hover {
-  background-color: #eeeeee;
-  color: #0f1111;
+  background-color: var(--color-surface-hover);
+  color: var(--color-text);
 }
 
 .closeButton:focus-visible {
-  outline: 2px solid #007185;
+  outline: 2px solid var(--color-link);
 }
 
 
@@ -222,10 +222,10 @@
   margin-top: 18px;
   padding: 11px;
 
-  background-color: #ffd814;
-  color: #0f1111;
+  background-color: var(--color-button-accent);
+  color: var(--color-text);
 
-  border: 1px solid #fcd200;
+  border: 1px solid var(--color-accent-border);
   border-radius: 20px;
 
   font-family: inherit;
@@ -238,11 +238,11 @@
 }
 
 .popup > button:last-child:hover {
-  background-color: #f7ca00;
+  background-color: var(--color-button-accent-hover);
 }
 
 .popup > button:last-child:focus-visible {
-  outline: 2px solid #007185;
+  outline: 2px solid var(--color-link);
   outline-offset: 2px;
 }
 

@@ -35,20 +35,20 @@
   flex-shrink: 0;
   width: 40px;
   height: 60px;
-  border: 1px solid #d5d9d9;
+  border: 1px solid var(--color-border);
   border-radius: 6px;
-  background-color: #ffffff;
-  color: #131921;
+  background-color: var(--color-surface);
+  color: var(--color-primary);
   font-size: 20px;
   cursor: pointer;
   transition: background-color 0.2s ease;
 }
 
 .arrow:hover {
-  background-color: #eaeded;
+  background-color: var(--color-surface-hover);
 }
 
 .arrow:focus-visible {
-  outline: 2px solid #007185;
+  outline: 2px solid var(--color-link);
   outline-offset: 2px;
 }

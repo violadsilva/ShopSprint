@@ -1,6 +1,6 @@
 .section {
   width: 100%;
-  padding: 24px 20px 0;
+  padding: var(--spacing-lg) 20px 0;
   margin: 0 auto;
   position: relative;
   box-sizing: border-box;
@@ -9,8 +9,8 @@
 .grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px;
-  max-width: 1500px;
+  gap: var(--spacing-md);
+  max-width: var(--container-width);
   margin: 0 auto;
 }
 

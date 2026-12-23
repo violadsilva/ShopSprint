@@ -11,8 +11,13 @@ import { useSearchParams } from 'react-router-dom';
 import useDebounce from '@/features/navigation/hooks/useDebounce';
 
 import { useCart } from '../../../../cart/context/CartContext';
+
+import useTheme from '@/features/theme/hooks/useTheme';
+
 function Navbar() {
   const { cartCount } = useCart();
+
+const { theme, setTheme } = useTheme();
 
   const [searchParams, setSearchParams] = useSearchParams();
 
@@ -72,6 +77,21 @@ function Navbar() {
         onQueryChange={handleQueryChange}
       />
       <LanguageSelector />
+      <div className={styles.themeSelector}>
+  <label htmlFor="theme">Theme</label>
+
+  <select
+    id="theme"
+    value={theme}
+    onChange={(event) =>
+      setTheme(event.target.value as 'light' | 'dark' | 'system')
+    }
+  >
+    <option value="light">Light</option>
+    <option value="dark">Dark</option>
+    <option value="system">System</option>
+  </select>
+</div>
       <div className={styles.headerAction} aria-label="Account and lists">
         <span>Hello, sign in</span>
         <strong>Account &amp; Lists</strong>

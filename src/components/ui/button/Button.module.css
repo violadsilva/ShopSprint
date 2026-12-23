@@ -9,31 +9,31 @@
 }
 
 .button--primary {
-  background-color: #131921;
-  color: #ffffff;
+  background-color: var(--color-primary);
+  color: var(--color-text-inverse);
 }
 
 .button--primary:hover {
-  background-color: #232f3e;
+  background-color: var(--color-secondary);
 }
 
 .button--secondary {
-  background-color: #e7e9ec;
-  color: #131921;
+  background-color: var(--color-background-muted);
+  color: var(--color-primary);
 }
 
 .button--secondary:hover {
-  background-color: #d5d9d9;
+  background-color: var(--color-border);
 }
 
 .button--outline {
   background-color: transparent;
-  color: #131921;
-  border: 1px solid #131921;
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
 }
 
 .button--outline:hover {
-  background-color: #f0f2f2;
+  background-color: var(--color-surface-hover);
 }
 
 .button:disabled {

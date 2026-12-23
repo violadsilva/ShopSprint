@@ -6,14 +6,14 @@
   height: 42px;
   border: 2px solid transparent;
   border-radius: 6px;
-  overflow: hidden;
-  background-color: #ffffff;
+  overflow: visible;
+  background-color: var(--color-surface);
   transition: border-color 0.2s ease;
 }
 
 /* Highlight the search bar when an element inside receives focus */
 .searchBar:focus-within {
-  border-color: #febd69;
+  border-color: var(--color-accent);
 }
 
 .categorySelect {
@@ -21,9 +21,9 @@
   flex-shrink: 0;
   padding: 0 8px;
   border: none;
-  border-right: 1px solid #d5d9d9;
-  background-color: #f3f3f3;
-  color: #333333;
+  border-right: 1px solid var(--color-border);
+  background-color: var(--color-background-muted);
+  color: var(--color-text);
   font-size: 13px;
   cursor: pointer;
   outline: none;
@@ -35,13 +35,13 @@
   padding: 0 12px;
   border: none;
   outline: none;
-  background-color: #ffffff;
-  color: #0f1111;
+  background-color: var(--color-surface);
+  color: var(--color-text);
   font-size: 15px;
 }
 
 .searchInput::placeholder {
-  color: #777777;
+  color: var(--color-text-muted);
 }
 
 .searchButton {
@@ -51,22 +51,22 @@
   width: 48px;
   flex-shrink: 0;
   border: none;
-  background-color: #febd69;
-  color: #111111;
+  background-color: var(--color-accent);
+  color: var(--color-text-on-accent);
   cursor: pointer;
   transition: background-color 0.2s ease;
 }
 
 .searchButton:hover {
-  background-color: #f3a847;
+  background-color: var(--color-accent-strong);
 }
 
 .searchButton:active {
-  background-color: #e99b32;
+  background-color: var(--color-accent-active);
 }
 
 .searchButton:focus-visible {
-  outline: 2px solid #131921;
+  outline: 2px solid var(--color-primary);
   outline-offset: -4px;
 }
 
@@ -110,4 +110,51 @@
   .searchButton {
     width: 38px;
   }
+}
+.searchBar {
+  position: relative;
+}
+
+.suggestionsList {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  margin: 0;
+  padding: 6px 0;
+  list-style: none;
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 4px 10px var(--color-shadow);
+}
+
+.suggestionsList button {
+  display: block;
+  width: 100%;
+  padding: 10px 14px;
+  border: 0;
+  background: transparent;
+  color: var(--color-text);
+  text-align: left;
+  cursor: pointer;
+}
+
+.suggestionsList button:hover,
+.activeSuggestion {
+  background: var(--color-background) !important;
+}
+
+.noSuggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  padding: 12px;
+  margin: 0;
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
 }

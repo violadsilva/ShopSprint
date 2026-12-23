@@ -1,0 +1,72 @@
+
+.skeletonCard {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  background-color: var(--color-surface);
+  border-radius: 8px;
+  min-width: 200px;
+}
+
+/* Shared shimmer effect */
+.imageSkeleton,
+.titleSkeleton,
+.ratingSkeleton,
+.priceSkeleton,
+.buttonSkeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-skeleton-start) 25%,
+    var(--color-skeleton-end) 50%,
+    var(--color-skeleton-start) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite linear;
+}
+
+/* Product image placeholder */
+.imageSkeleton {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 6px;
+}
+
+/* Product title placeholder */
+.titleSkeleton {
+  width: 90%;
+  height: 14px;
+  border-radius: 4px;
+}
+
+/* Product rating placeholder */
+.ratingSkeleton {
+  width: 55%;
+  height: 12px;
+  border-radius: 4px;
+}
+
+/* Product price placeholder */
+.priceSkeleton {
+  width: 40%;
+  height: 18px;
+  border-radius: 4px;
+}
+
+/* Add to cart button placeholder */
+.buttonSkeleton {
+  width: 100%;
+  height: 32px;
+  border-radius: 20px;
+}
+
+/* Shimmer animation */
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+
+  100% {
+    background-position: -200% 0;
+  }
+}
